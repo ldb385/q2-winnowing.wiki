@@ -5,7 +5,7 @@ Qiime2 plugin for generating a feature selection of data in order to generate a 
 Diversity and Environmental measures can then be performed on this output to measure the connectivity of the generated winnowed community.</br>
 This plugin was developed in order integrate R and Jupyter code into Python as well as Qiime2.</br>
 </p>
-
+<b> NOTE THIS IS UNFINISHED </b>
  
 # Installation
 __NOTE: These instructions assume you are working within a terminal. If not in a terminal please open one to follow along.__
@@ -21,9 +21,11 @@ __NOTE: These instructions assume you are working within a terminal. If not in a
     * If error please run python plugin_setup.py.
     * If qiime2 does not import it is likely an issue with PYTHONPATH or conda environment.
     * See qiime2 documentation for more information https://dev.qiime2.org/latest/tutorials/first-plugin-tutorial/.
-1. Run "pip install minepy".
-    * Other libraries that may need to be installed are:
-        * seaborn, matplotlib, sklearn, networkx, scipy, pandas, and numpy
+1. Dependencies should be automatically installed through setup.
+    * Libraries used are:
+        * minepy, seaborn, matplotlib, sklearn, networkx, scipy, pandas, and numpy
+    * If a dependency was not installed use "pip install LIBRARY".
+    * Ex) Run "pip install minepy".
 1. Run "qiime winnowing".
     * There should be quite a bit of output to console. This is just R configuring libraries and is nothing to be concerned about.
     * If you do not get output it might be that your libraries are already configured. __NOTE: output should only be extensive on first run of command.__
